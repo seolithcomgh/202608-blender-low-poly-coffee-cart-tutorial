@@ -1,0 +1,11 @@
+# Learner-generated Blender files and renders
+*.blend
+*.blend1
+output/*
+examples/*
+
+!output/.gitkeep
+!examples/.gitkeep
+
+# Local operating-system files
+.DS_Store
